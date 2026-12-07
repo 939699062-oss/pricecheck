@@ -1,0 +1,39 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "wallet": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+  "schema_checked_at": "2026-12-07T03:11:07.659Z",
+  "deploy_tx_hash": "0xf0f1a2e39b60b5d6da133b2390c9a8e5665423378d1bfb75e85c3bf7bda0cf6b",
+  "deploy_receipt": {
+    "tx_execution_result": "FINISHED_WITH_RETURN",
+    "contract_address": "0xF6eda0Bf3Fe33f6734DaC97264404a84D6859018",
+    "success": true
+  },
+  "contract_address": "0xF6eda0Bf3Fe33f6734DaC97264404a84D6859018",
+  "submit_tx_hash": "0x572a2ccf78bd0f910fb62ed795a2ac0f9cb542343d76d9c520ab921ad9efc948",
+  "submit_success": true,
+  "run_check_tx_hash": "0xec01f38b3993b9a243613df5dab69967db681c21e4f328cf9d4378a61eeb16a8",
+  "run_check_success": true,
+  "run_check_execution": "FINISHED_WITH_RETURN",
+  "live_check": {
+    "check_id": 0,
+    "asset": "Ethereum (ETH)",
+    "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+    "claimed_price_cents": 142000,
+    "tolerance_percent": 10,
+    "verdict": {
+      "asset": "Ethereum (ETH)",
+      "claimed_price_cents": 142000,
+      "extracted_price_cents": 146496,
+      "reasoning": "The page shows Ethereum at $1464.96, which is 146496 cents and within 10% of the claimed 142000 cents.",
+      "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+      "status": "checked",
+      "submitter": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+      "tolerance_percent": 10,
+      "verdict": "match"
+    },
+    "verdicts": {
+      "0": "match"
+    }
+  }
+}
